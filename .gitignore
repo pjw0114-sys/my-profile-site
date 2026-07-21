@@ -1,0 +1,30 @@
+# IDE 및 편집기
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS 파일
+Thumbs.db
+.DS_Store
+
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# 빌드 결과물
+dist/
+build/
+out/
+
+# 기타
+.cache/
+*.log
